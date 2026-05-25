@@ -1,0 +1,213 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#0f0f0f;
+    color:white;
+    line-height:1.6;
+}
+
+/* NAVBAR */
+
+nav{
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 50px;
+
+    background:#1a1a1a;
+
+    position:sticky;
+
+    top:0;
+}
+
+.logo{
+    color:#00adb5;
+}
+
+nav ul{
+    display:flex;
+
+    gap:20px;
+
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+
+    color:white;
+
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00adb5;
+}
+
+/* HERO SECTION */
+
+#hero{
+    height:90vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+}
+
+.hero-text h2{
+    font-size:4rem;
+
+    margin-bottom:20px;
+}
+
+.hero-text span{
+    color:#00adb5;
+}
+
+.hero-text p{
+    font-size:1.2rem;
+
+    margin-top:10px;
+}
+
+/* BUTTON */
+
+button{
+    margin-top:25px;
+
+    padding:12px 24px;
+
+    border:none;
+
+    background:#00adb5;
+
+    color:white;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+
+    background:#00949b;
+}
+
+/* SECTIONS */
+
+section{
+    padding:80px 50px;
+}
+
+section h2{
+    margin-bottom:30px;
+
+    color:#00adb5;
+}
+
+/* ABOUT */
+
+#about p{
+    max-width:800px;
+}
+
+/* SKILLS */
+
+.skills-container{
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+.skill-card{
+    background:#1e1e1e;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    width:250px;
+
+    transition:0.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-5px);
+}
+
+/* PROJECTS */
+
+.project-container{
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+.project-card{
+    background:#1e1e1e;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    width:300px;
+
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+}
+
+/* CONTACT */
+
+form{
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    width:350px;
+}
+
+input,
+textarea{
+    padding:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    outline:none;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+
+    padding:20px;
+
+    background:#1a1a1a;
+}
